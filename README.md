@@ -75,5 +75,5 @@ The data comes from the DrivenData competition "Richter's Predictor: Modeling Ea
 
 ## Author
 
-[Your Name]
-[Link to your LinkedIn or contact]
+Shaurya Kangude
+
